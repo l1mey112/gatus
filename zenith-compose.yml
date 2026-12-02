@@ -1,9 +1,9 @@
 services:
   app:
-    image: "docker.io/twinproduction/gatus@sha256:20d582f02c0d23d6c44c7d156d4d71da8f0eb59d9cfaef1b3a703070d8a7e768"
+    image: "docker.io/twinproduction/gatus@sha256:23b615b82e5fbdfa9a8d3803125e0ab58b4112924e3945a808e8a758d284a927"
     x-zenith-image:
       source: "twinproduction/gatus:latest"
-      last_pin: "docker.io/twinproduction/gatus@sha256:20d582f02c0d23d6c44c7d156d4d71da8f0eb59d9cfaef1b3a703070d8a7e768"
+      last_pin: "docker.io/twinproduction/gatus@sha256:23b615b82e5fbdfa9a8d3803125e0ab58b4112924e3945a808e8a758d284a927"
     restart: unless-stopped
     ports:
       - "8080:8080"
